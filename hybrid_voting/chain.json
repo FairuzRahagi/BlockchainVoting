@@ -1,0 +1,35 @@
+{
+    "chain": [
+        {
+            "index": 0,
+            "timestamp": 1762237126.9724565,
+            "votes": [],
+            "previous_hash": "0",
+            "hash": "aeebad4a796fcc2e15dc4c6061b45ed9b373f26adfc798ca7d2d8cc58182718e"
+        },
+        {
+            "index": 1,
+            "timestamp": 1762237126.9809303,
+            "votes": [
+                {
+                    "voter": "Fairuz",
+                    "candidate": "Kandidat A"
+                }
+            ],
+            "previous_hash": "aeebad4a796fcc2e15dc4c6061b45ed9b373f26adfc798ca7d2d8cc58182718e",
+            "hash": "59ede19278a31fde96eac349d98a6805d99e7a520b401b6a8344978f24291900"
+        },
+        {
+            "index": 2,
+            "timestamp": 1762237132.8510733,
+            "votes": [
+                {
+                    "voter": "madara",
+                    "candidate": "Kandidat A"
+                }
+            ],
+            "previous_hash": "59ede19278a31fde96eac349d98a6805d99e7a520b401b6a8344978f24291900",
+            "hash": "75cf329cd38ef1939af249a92409cdd07017157711cff524101e474fe5661279"
+        }
+    ]
+}

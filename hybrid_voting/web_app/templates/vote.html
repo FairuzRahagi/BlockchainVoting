@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Voting Blockchain</title>
+    <style>
+        body {
+            font-family: "Segoe UI", Arial, sans-serif;
+            background: #f4f7fa;
+            text-align: center;
+            padding: 40px;
+        }
+        h1 {
+            color: #333;
+            margin-bottom: 20px;
+        }
+        form {
+            background: white;
+            display: inline-block;
+            padding: 30px 50px;
+            border-radius: 10px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+        }
+        select, input[type="text"] {
+            font-size: 16px;
+            padding: 8px;
+            border-radius: 5px;
+            border: 1px solid #ccc;
+            margin-bottom: 15px;
+            width: 220px;
+        }
+        button {
+            margin-top: 15px;
+            background-color: #007bff;
+            color: white;
+            border: none;
+            padding: 10px 20px;
+            font-size: 16px;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+        button:hover {
+            background-color: #0056b3;
+        }
+        .results-btn {
+            background-color: #28a745;
+            margin-left: 10px;
+        }
+        .results-btn:hover {
+            background-color: #218838;
+        }
+        .container {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            flex-wrap: wrap;
+        }
+        /* message */
+        .message {
+            margin-top: 25px;
+            padding: 15px;
+            border-radius: 8px;
+            font-weight: bold;
+            display: inline-block;
+            max-width: 500px;
+        }
+        .success {
+            background: #d4edda;
+            color: #155724;
+            border: 1px solid #c3e6cb;
+        }
+        .error {
+            background: #f8d7da;
+            color: #721c24;
+            border: 1px solid #f5c6cb;
+        }
+    </style>
+</head>
+<body>
+    <h1>🗳️ Pilih Kandidat</h1>
+
+    <form action="/vote" method="post">
+        <div>
+            <label for="voter_name"><b>Nama / ID Pemilih:</b></label><br>
+            <input type="text" id="voter_name" name="voter_name" placeholder="Masukkan Nama atau ID Anda" value="{{ request.form.get('voter_name','') }}" required>
+        </div>
+        <br>
+        <div>
+            <label for="candidate"><b>Pilih Kandidat:</b></label><br>
+            <select id="candidate" name="candidate" required>
+                {% for c in candidates %}
+                    <option value="{{ c }}" {% if request.form.get('candidate') == c %}selected{% endif %}>{{ c }}</option>
+                {% endfor %}
+            </select>
+        </div>
+        <div class="container">
+            <button type="submit">Kirim Suara</button>
+            <a href="/results">
+                <button type="button" class="results-btn">📊 Lihat Hasil Sementara</button>
+            </a>
+        </div>
+    </form>
+
+    {% if message %}
+    <div class="message {% if 'berhasil' in message or '✅' in message %}success{% else %}error{% endif %}">
+        {{ message }}
+    </div>
+    {% endif %}
+</body>
+</html>

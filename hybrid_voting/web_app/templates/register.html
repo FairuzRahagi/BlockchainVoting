@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Registrasi Voter</title>
+</head>
+<body>
+    <h1>Registrasi Voter</h1>
+    <form action="/register_voter" method="POST">
+        <label>Nama:</label>
+        <input type="text" name="voter_name" required>
+        <button type="submit">Register</button>
+    </form>
+
+    {% if message %}
+        <p>{{ message }}</p>
+    {% endif %}
+
+    <a href="/vote">Lanjut ke Voting</a>
+</body>
+</html>

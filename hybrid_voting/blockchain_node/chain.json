@@ -1,0 +1,50 @@
+{
+    "chain": [
+        {
+            "index": 0,
+            "timestamp": 1762237258.91334,
+            "votes": [],
+            "previous_hash": "0",
+            "hash": "aeebad4a796fcc2e15dc4c6061b45ed9b373f26adfc798ca7d2d8cc58182718e"
+        },
+        {
+            "index": 1,
+            "timestamp": 1762237258.9208503,
+            "votes": [
+                {
+                    "voter": "Fairuz",
+                    "candidate": "Kandidat A",
+                    "signature_valid": true
+                }
+            ],
+            "previous_hash": "aeebad4a796fcc2e15dc4c6061b45ed9b373f26adfc798ca7d2d8cc58182718e",
+            "hash": "e708b08e86179c85e281f6d59674e36cd9ddbd4174dc09518348821558653ed9"
+        },
+        {
+            "index": 2,
+            "timestamp": 1762238286.766598,
+            "votes": [
+                {
+                    "voter": "sasasa",
+                    "candidate": "Kandidat B",
+                    "signature_valid": true
+                }
+            ],
+            "previous_hash": "e708b08e86179c85e281f6d59674e36cd9ddbd4174dc09518348821558653ed9",
+            "hash": "df36de4d26dcef9aab36ff0ce01fbd62e17936972975cb867f20e5f92de93921"
+        },
+        {
+            "index": 3,
+            "timestamp": 1762239470.1327846,
+            "votes": [
+                {
+                    "voter": "Voter",
+                    "candidate": "Kandidat A",
+                    "signature_valid": true
+                }
+            ],
+            "previous_hash": "df36de4d26dcef9aab36ff0ce01fbd62e17936972975cb867f20e5f92de93921",
+            "hash": "a1266035955149e1f7d87203fb996fb76569cc1080a442a0d911cb500bf648c5"
+        }
+    ]
+}
